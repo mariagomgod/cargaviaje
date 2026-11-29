@@ -1,0 +1,161 @@
+﻿prioridad_marca;marca;modelo;generacion_periodo;tipo_vehiculo;conector_ac;conector_dc;potencia_ac_max_kw;potencia_dc_max_kw;notas
+Tesla;Model 3;2019-2023;BEV;TYPE2;CCS2;11;250;1;Validar versión
+Tesla;Model 3;2023-actual;BEV;TYPE2;CCS2;11;250;1;Validar versión
+Tesla;Model Y;2021-actual;BEV;TYPE2;CCS2;11;250;1;Validar versión
+Tesla;Model S;2017-2021;BEV;TYPE2;CCS2;11;250;1;Validar versión
+Tesla;Model S;2021-actual;BEV;TYPE2;CCS2;11;250;1;Validar versión
+Tesla;Model X;2017-2021;BEV;TYPE2;CCS2;11;250;1;Validar versión
+Tesla;Model X;2021-actual;BEV;TYPE2;CCS2;11;250;1;Validar versión
+BYD;Dolphin;2023-actual;BEV;TYPE2;CCS2;11;150;1;
+BYD;Dolphin Surf;2024-actual;BEV;TYPE2;CCS2;7.4;88;1;Validar versión
+BYD;Atto 3;2022-actual;BEV;TYPE2;CCS2;11;150;1;
+BYD;Seal;2023-actual;BEV;TYPE2;CCS2;11;150;1;
+BYD;Seal U;2024-actual;BEV;TYPE2;CCS2;11;150;1;
+BYD;Seal U DM-i;2024-actual;PHEV;TYPE2;;6.6;;1;Sin DC
+Kia;e-Niro;2018-2022;BEV;TYPE2;CCS2;7.2;100;1;
+Kia;Niro EV;2022-actual;BEV;TYPE2;CCS2;11;100;1;
+Kia;Niro PHEV;2022-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Kia;EV6;2021-actual;BEV;TYPE2;CCS2;11;350;1;
+Kia;EV3;2024-actual;BEV;TYPE2;CCS2;11;150;1;
+Kia;EV9;2023-actual;BEV;TYPE2;CCS2;11;230;1;
+Kia;Sportage PHEV;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Kia;Sorento PHEV;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Renault;Zoe;2017-2019;BEV;TYPE2;;22;;1;Sin DC
+Renault;Zoe;2020-2022;BEV;TYPE2;CCS2;22;50;1;CCS según versión
+Renault;Megane E-Tech;2022-actual;BEV;TYPE2;CCS2;22;130;1;
+Renault;Scenic E-Tech;2024-actual;BEV;TYPE2;CCS2;22;150;1;
+Renault;R5 E-Tech;2024-actual;BEV;TYPE2;CCS2;11;100;1;
+Renault;Captur E-Tech;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Renault;Clio E-Tech;2020-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Renault;Austral E-Tech;2023-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Renault;Espace E-Tech;2023-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Mercedes-Benz;EQC;2019-2023;BEV;TYPE2;CCS2;11;110;1;
+Mercedes-Benz;EQA;2021-actual;BEV;TYPE2;CCS2;11;100;1;
+Mercedes-Benz;EQB;2021-actual;BEV;TYPE2;CCS2;11;100;1;
+Mercedes-Benz;EQE;2022-actual;BEV;TYPE2;CCS2;11;170;1;
+Mercedes-Benz;EQS;2021-actual;BEV;TYPE2;CCS2;11;200;1;
+Mercedes-Benz;A 250 e;2019-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Mercedes-Benz;GLA 250 e;2020-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Mercedes-Benz;GLC 300 e;2020-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+BMW;i3;2017-2022;BEV;TYPE2;CCS2;11;50;1;
+BMW;i4;2021-actual;BEV;TYPE2;CCS2;11;205;1;
+BMW;iX;2021-actual;BEV;TYPE2;CCS2;11;200;1;
+BMW;iX1;2022-actual;BEV;TYPE2;CCS2;11;130;1;
+BMW;iX2;2024-actual;BEV;TYPE2;CCS2;11;130;1;
+BMW;330e;2017-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+BMW;X1 xDrive25e;2020-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+BMW;X3 xDrive30e;2019-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+BMW;X5 xDrive45e;2019-2023;PHEV;TYPE2;;7.4;;1;Sin DC
+Volkswagen;e-Golf;2017-2020;BEV;TYPE2;CCS2;7.2;40;1;
+Volkswagen;ID.3;2020-actual;BEV;TYPE2;CCS2;11;120;1;
+Volkswagen;ID.4;2021-actual;BEV;TYPE2;CCS2;11;135;1;
+Volkswagen;ID.5;2022-actual;BEV;TYPE2;CCS2;11;135;1;
+Volkswagen;ID.7;2023-actual;BEV;TYPE2;CCS2;11;175;1;
+Volkswagen;ID. Buzz;2022-actual;BEV;TYPE2;CCS2;11;170;1;
+Volkswagen;Passat GTE;2017-2023;PHEV;TYPE2;;7.2;;1;Sin DC
+Volkswagen;Tiguan eHybrid;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Hyundai;Ioniq Electric;2017-2022;BEV;TYPE2;CCS2;6.6;50;1;
+Hyundai;Kona Electric;2018-actual;BEV;TYPE2;CCS2;7.2;100;1;
+Hyundai;Ioniq 5;2021-actual;BEV;TYPE2;CCS2;11;350;1;
+Hyundai;Ioniq 6;2023-actual;BEV;TYPE2;CCS2;11;350;1;
+Hyundai;Inster;2024-actual;BEV;TYPE2;CCS2;7.2;100;1;
+Hyundai;Tucson PHEV;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Hyundai;Santa Fe PHEV;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Peugeot;e-208;2019-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Peugeot;e-2008;2020-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Peugeot;e-3008;2024-actual;BEV;TYPE2;CCS2;11;160;1;
+Peugeot;e-5008;2024-actual;BEV;TYPE2;CCS2;11;160;1;
+Peugeot;3008 Hybrid;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Peugeot;5008 Hybrid;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Peugeot;408 Hybrid;2023-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Citroën;e-C4;2020-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Citroën;e-C3;2024-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Citroën;ë-C5 Aircross;2022-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Citroën;C5 Aircross Hybrid;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Citroën;C5 X Hybrid;2023-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Volvo;XC40 Recharge;2020-actual;BEV;TYPE2;CCS2;11;150;1;
+Volvo;C40 Recharge;2022-actual;BEV;TYPE2;CCS2;11;150;1;
+Volvo;EX40;2024-actual;BEV;TYPE2;CCS2;11;200;1;
+Volvo;EC40;2024-actual;BEV;TYPE2;CCS2;11;200;1;
+Volvo;EX30;2023-actual;BEV;TYPE2;CCS2;11;153;1;
+Volvo;EX90;2024-actual;BEV;TYPE2;CCS2;11;250;1;
+Volvo;XC60 T8;2017-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Volvo;XC90 T8;2017-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Volvo;S60 T8;2019-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Toyota;Prius PHEV;2017-actual;PHEV;TYPE2;;3.3;;1;Sin DC
+Toyota;RAV4 PHEV;2021-actual;PHEV;TYPE2;;6.6;;1;Sin DC
+Toyota;bZ4X;2022-actual;BEV;TYPE2;CCS2;11;150;1;
+Toyota;C-HR PHEV;2024-actual;PHEV;TYPE2;;6.6;;1;Sin DC
+Toyota;Karoq;2024-actual;BEV;TYPE2;CCS2;11;150;1;Revisar denominación: bZ4X/Urban Cruiser
+Ford;Mustang Mach-E;2021-actual;BEV;TYPE2;CCS2;11;150;1;
+Ford;Explorer EV;2024-actual;BEV;TYPE2;CCS2;11;150;1;
+Ford;Capri EV;2024-actual;BEV;TYPE2;CCS2;11;185;1;
+Ford;Kuga PHEV;2020-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Škoda;Citigo-e iV;2020-actual;BEV;TYPE2;;7.2;;1;Sin DC
+Škoda;Enyaq;2021-actual;BEV;TYPE2;CCS2;11;135;1;
+Škoda;Elroq;2024-actual;BEV;TYPE2;CCS2;11;175;1;
+Škoda;Octavia iV;2020-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Škoda;Superb iV;2020-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Škoda;Kodiaq iV;2024-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Cupra;Born;2021-actual;BEV;TYPE2;CCS2;11;135;1;
+Cupra;Tavascan;2024-actual;BEV;TYPE2;CCS2;11;135;1;
+Cupra;Formentor e-Hybrid;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Cupra;Leon e-Hybrid;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Cupra;Terramar e-Hybrid;2024-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+SEAT;Mii Electric;2020-2021;BEV;TYPE2;;7.2;;1;Sin DC
+SEAT;León e-Hybrid;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+SEAT;Formentor e-Hybrid;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Audi;e-tron;2019-2023;BEV;TYPE2;CCS2;11;150;1;
+Audi;Q4 e-tron;2021-actual;BEV;TYPE2;CCS2;11;135;1;
+Audi;Q6 e-tron;2024-actual;BEV;TYPE2;CCS2;11;270;1;
+Audi;e-tron GT;2021-actual;BEV;TYPE2;CCS2;11;270;1;
+Audi;A3 TFSI e;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Audi;Q5 TFSI e;2021-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Opel;Corsa-e;2019-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Opel;Mokka-e;2021-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Opel;Astra Electric;2023-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Opel;Grandland PHEV;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Opel;Astra PHEV;2022-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Nissan;Leaf;2017-actual;BEV;TYPE2;CHADEMO;6.6;50;1;
+Nissan;Ariya;2022-actual;BEV;TYPE2;CCS2;7.4;130;1;
+Nissan;Qashqai PHEV;2022-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Nissan;X-Trail PHEV;2023-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Polestar;2;2020-actual;BEV;TYPE2;CCS2;11;205;1;
+Polestar;3;2023-actual;BEV;TYPE2;CCS2;11;250;1;
+Polestar;4;2024-actual;BEV;TYPE2;CCS2;11;200;1;
+MG;ZS EV;2019-actual;BEV;TYPE2;CCS2;7.4;76;1;
+MG;MG4;2022-actual;BEV;TYPE2;CCS2;11;135;1;
+MG;MG5;2020-actual;BEV;TYPE2;CCS2;7.4;87;1;
+MG;Marvel R;2021-actual;BEV;TYPE2;CCS2;7.4;115;1;
+MG;HS PHEV;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+MG;MG3 PHEV;2024-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Mitsubishi;Outlander PHEV;2017-actual;PHEV;TYPE2;CHADEMO;3.7;50;1;Según generación
+Mitsubishi;Eclipse Cross PHEV;2021-actual;PHEV;TYPE2;CHADEMO;3.7;50;1;Sin DC según versión
+Fiat;500e;2020-actual;BEV;TYPE2;CCS2;7.4;85;1;
+Fiat;600e;2023-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Fiat;Panda e;2024-actual;BEV;TYPE2;CCS2;7.4;100;1;
+Fiat;Grande Panda;2024-actual;BEV;TYPE2;CCS2;7.4;100;1;Validar versión
+Dacia;Spring;2021-actual;BEV;TYPE2;CCS2;7.4;30;1;
+Dacia;Spring;2024-actual;BEV;TYPE2;CCS2;7.4;45;1;
+Smart;EQ fortwo;2020-actual;BEV;TYPE2;;7.4;;1;Sin DC
+Smart;EQ forfour;2020-actual;BEV;TYPE2;;7.4;;1;Sin DC
+Smart;#1;2023-actual;BEV;TYPE2;CCS2;7.4;150;1;
+Smart;#3;2023-actual;BEV;TYPE2;CCS2;7.4;150;1;
+Mini;Cooper SE;2020-actual;BEV;TYPE2;CCS2;7.4;95;1;
+Mini;Countryman PHEV;2017-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Mini;Aceman;2024-actual;BEV;TYPE2;CCS2;7.4;95;1;
+Mini;Countryman SE;2024-actual;BEV;TYPE2;CCS2;7.4;130;1;
+Porsche;Taycan;2020-actual;BEV;TYPE2;CCS2;11;270;1;
+Porsche;Macan EV;2024-actual;BEV;TYPE2;CCS2;11;270;1;
+Porsche;Cayenne E-Hybrid;2019-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Porsche;Panamera E-Hybrid;2017-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Jeep;Avenger;2023-actual;BEV;TYPE2;CCS2;11;100;1;
+Jeep;Compass;2024-actual;BEV;TYPE2;CCS2;11;100;1;Validar versión
+Jeep;Wrangler 4xe;2021-actual;PHEV;TYPE2;;7.4;;1;Sin DC
+Jeep;Renegade 4xe;2024-actual;PHEV;TYPE2;;7.4;;1;Validar versión
+Mazda;MX-30;2020-actual;BEV;TYPE2;CCS2;7.2;75;1;
+Mazda;CX-60 PHEV;2022-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Mazda;CX-80 PHEV;2024-actual;PHEV;TYPE2;;7.2;;1;Sin DC
+Lexus;RZ;2023-actual;BEV;TYPE2;CCS2;11;150;1;
+Lexus;NX 450h+;2022-actual;PHEV;TYPE2;;6.6;;1;Sin DC
+Lexus;RX 450h+;2023-actual;PHEV;TYPE2;;6.6;;1;Sin DC

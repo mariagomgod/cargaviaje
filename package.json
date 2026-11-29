@@ -1,0 +1,11 @@
+{
+  "name": "cargaviaje",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cargaviaje: planificador de viajes largos en coche eléctrico. Servidor (backend/) y página (frontend/).",
+  "scripts": {
+    "construir": "cd frontend && npm install && npm run build",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cargaviaje-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "La página de Cargaviaje (React). Solo enseña la información y sabe cómo llamar al servidor.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
