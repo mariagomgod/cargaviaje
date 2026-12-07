@@ -103,7 +103,7 @@ La clave de Geoapify, en cambio, **no llega nunca al navegador**: todas las llam
 | `GET /api/vehiculos/coincidencia?marca=&modelo=&anio=` | Si ese coche está en la base de datos y qué se rellenaría solo. *(pública)* |
 | `GET /api/config` | Da a la página lo que necesita para arrancar: clave del mapa, origen de los datos de cargadores, límites y opciones (enchufes, potencias). |
 | `POST /api/eventos` | La página avisa de algo que ha pasado (búsqueda, ruta, cargador elegido). Solo vale lo que está en el plan de seguimiento: cualquier otro evento o propiedad se rechaza. Con la analítica apagada no hace nada. |
-| `POST /api/valoraciones` · `GET /api/valoraciones/pendiente` · `POST /api/valoraciones/respuesta` | La pregunta «¿El cargador estaba disponible cuando llegaste?»: se apunta, se consulta si toca y se contesta (guardada en el servidor, así sale en cualquier dispositivo). |
+| `POST /api/valoraciones` · `GET /api/valoraciones/pendiente` · `POST /api/valoraciones/respuesta` | La pregunta «¿El cargador funcionaba cuando llegaste?»: se apunta, se consulta si toca y se contesta (guardada en el servidor, así sale en cualquier dispositivo). |
 | `GET /api/lugares?texto=` | Sugerencias de sitios mientras se escribe (ciudades primero). |
 | `POST /api/viajes` | Calcula el viaje: busca origen y destino, pide la ruta, y devuelve los cargadores cercanos, las paradas propuestas, las alternativas, el aviso si queda fuera de España y el enlace de Google Maps. |
 | `POST /api/tiempo` | Temperatura y probabilidad de lluvia en cada parada, a la hora a la que se llegará. |

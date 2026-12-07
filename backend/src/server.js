@@ -27,7 +27,7 @@ if (!config.claveGoogleMaps) console.warn('AVISO: falta GOOGLE_MAPS_API_KEY (arc
 // La analítica dice en qué estado está sin enseñar nunca el token.
 if (app.analitica.modo === 'mixpanel') console.log('Analítica: Mixpanel (región ' + config.analitica.region.toUpperCase() + ', entorno «' + config.analitica.entorno + '»). Los eventos salen de este servidor; a Mixpanel no llega ningún dato personal.');
 else if (app.analitica.modo === 'consola') console.warn('Analítica: modo consola (ANALITICA_CONSOLA=1): los eventos se escriben aquí y NO se mandan a ningún sitio.');
-if (config.analitica.preguntaYa && app.analitica.activa) console.warn('AVISO: ANALITICA_PREGUNTA_YA=1 (modo de prueba): la pregunta «¿El cargador estaba disponible…?» sale en cuanto eliges un cargador y sus respuestas llevan modo_prueba=true. Úsalo solo con un proyecto de pruebas de Mixpanel.');
+if (config.analitica.preguntaYa && app.analitica.activa) console.warn('AVISO: ANALITICA_PREGUNTA_YA=1 (modo de prueba): la pregunta «¿El cargador funcionaba…?» sale en cuanto eliges un cargador y sus respuestas llevan modo_prueba=true. Úsalo solo con un proyecto de pruebas de Mixpanel.');
 if (app.analitica.modo === 'apagada') console.log('Analítica: apagada (no hay MIXPANEL_TOKEN en backend/.env). La app funciona igual; mira ANALITICA.md para encenderla.');
 app.servidor.listen(config.puerto, config.host, () => {
   console.log('Cargaviaje en http://' + (config.host === '0.0.0.0' ? 'localhost' : config.host) + ':' + config.puerto + ' · ' + app.cargadores.lista.length + ' instalaciones de carga (' + app.cargadores.fuente + ')');

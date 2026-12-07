@@ -86,7 +86,7 @@ export default function App({ perfil, alSalir, saliendo, errorSalir }) {
   const [mensajeTiempo, setMensajeTiempo] = useState({ txt: '', tipo: 'nota' });
   const [desvios, setDesvios] = useState({});
   const [, setTickFoco] = useState(0);
-  const [pregunta, setPregunta] = useState(null);  // «¿El cargador estaba disponible cuando llegaste?» (solo si toca preguntarla)
+  const [pregunta, setPregunta] = useState(null);  // «¿El cargador funcionaba cuando llegaste?» (solo si toca preguntarla)
 
   const panel = useRef(null), mapaRef = useRef(null);
   // Analítica: qué búsqueda y qué ruta están en pantalla, y qué cargadores ya se han apuntado como elegidos (para no avisar dos veces de lo mismo).

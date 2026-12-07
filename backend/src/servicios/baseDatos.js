@@ -71,7 +71,7 @@ CREATE TABLE IF NOT EXISTS analitica_usuarios (
   ultima_ruta_id TEXT,                  -- para no contar dos veces la misma ruta si la página repite el aviso
   primera_ruta_id TEXT                  -- la primera ruta que planificó: así se sabe si un cargador se eligió en su primera ruta
 );
--- La pregunta «¿El cargador estaba disponible cuando llegaste?»: se guarda aquí (no en el navegador) para que salga en cualquier dispositivo.
+-- La pregunta «¿El cargador funcionaba cuando llegaste?»: se guarda aquí (no en el navegador) para que salga en cualquier dispositivo.
 CREATE TABLE IF NOT EXISTS valoraciones (
   usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
   ruta_id TEXT NOT NULL,

@@ -1,4 +1,4 @@
-// La pregunta «¿El cargador estaba disponible cuando llegaste?». Cuando la persona elige parada o se lleva la ruta, se apunta aquí el primer cargador de su viaje
+// La pregunta «¿El cargador funcionaba cuando llegaste?». Cuando la persona elige parada o se lleva la ruta, se apunta aquí el primer cargador de su viaje
 // y la hora a la que se calcula que llegaría; pasado un rato desde esa hora, la próxima vez que abra la app (en el dispositivo que sea) se le pregunta UNA vez.
 // Se guarda en la base de datos del servidor (tabla «valoraciones») y no en el navegador, para que salga en cualquier dispositivo.
 import { ErrorApp } from '../dominio/errores.js';

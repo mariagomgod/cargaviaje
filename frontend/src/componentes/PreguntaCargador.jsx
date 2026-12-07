@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api.js';
 
-// «¿El cargador estaba disponible cuando llegaste?»: una pregunta rápida, de un toque, que sale una sola vez cuando ya ha pasado la hora a la que se calculó
+// «¿El cargador funcionaba cuando llegaste?»: una pregunta rápida, de un toque, que sale una sola vez cuando ya ha pasado la hora a la que se calculó
 // que la persona llegaría. Se puede ignorar («Ahora no») y no tapa nada: es una tarjeta más del panel.
 //   pregunta: { ruta_id, cargador_texto } · alTerminar: la tarjeta se quita (contestada o cerrada)
 export default function PreguntaCargador({ pregunta, alTerminar }) {
@@ -27,11 +27,11 @@ export default function PreguntaCargador({ pregunta, alTerminar }) {
     }
   }
 
-  if (estado === 'gracias') return <div className="pregunta-cargador" id="pregunta-cargador" role="status"><p className="pregunta-gracias">¡Gracias! Nos ayuda a saber si los cargadores están libres.</p></div>;
+  if (estado === 'gracias') return <div className="pregunta-cargador" id="pregunta-cargador" role="status"><p className="pregunta-gracias">¡Gracias! Nos ayuda a saber si los cargadores funcionan.</p></div>;
   const ocupado = estado === 'enviando';
   return (
     <section className="pregunta-cargador" id="pregunta-cargador" aria-labelledby="pregunta-titulo">
-      <p className="pregunta-titulo" id="pregunta-titulo">¿El cargador estaba disponible cuando llegaste?</p>
+      <p className="pregunta-titulo" id="pregunta-titulo">¿El cargador funcionaba cuando llegaste?</p>
       <p className="pregunta-detalle">{'Hablamos de ' + pregunta.cargador_texto + ', la primera parada de tu último viaje.'}</p>
       <div className="pregunta-respuestas">
         <button type="button" className="accion" id="pregunta-si" disabled={ocupado} onClick={() => contestar('si')}>Sí</button>

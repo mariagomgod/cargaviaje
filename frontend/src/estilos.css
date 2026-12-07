@@ -268,7 +268,7 @@ input[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 1px 
 .accion.principal-a:hover { background: var(--accent); filter: brightness(1.12); }
 .accion[hidden], #compartir-url[hidden], #compartir-limite[hidden] { display: none; }
 a.accion:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-/* La pregunta «¿El cargador estaba disponible cuando llegaste?»: una tarjeta más del panel, de un toque, sin tapar nada */
+/* La pregunta «¿El cargador funcionaba cuando llegaste?»: una tarjeta más del panel, de un toque, sin tapar nada */
 .pregunta-cargador { background: var(--bg); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radio); padding: 12px 14px; display: grid; gap: 8px; }
 .pregunta-titulo { margin: 0; font-weight: 600; }
 .pregunta-detalle, .pregunta-gracias { margin: 0; font-size: 14px; color: var(--muted); }

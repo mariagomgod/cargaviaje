@@ -44,7 +44,7 @@ Opcional, solo para probar: `ANALITICA_ENTORNO=pruebas` (queda anotado en cada e
    - Planifica un viaje (por ejemplo Madrid → Valencia con autonomía 300) → `route_search_started`, `route_planned`.
    - Escribe un origen que no existe («Zzzzz») y pulsa Planificar → `route_search_no_results`.
    - En un viaje con paradas, abre «Otras opciones en este tramo» y pulsa «Usar esta parada» (o «Abrir en Google Maps») → `charger_selected`.
-   - La pregunta «¿El cargador estaba disponible cuando llegaste?» → `charger_availability_feedback`. Ver el paso 5.
+   - La pregunta «¿El cargador funcionaba cuando llegaste?» → `charger_availability_feedback`. Ver el paso 5.
 3. En Mixpanel mira **Data → Events** (antes se llamaba *Live View*): los eventos aparecen en unos segundos. Si pulsas el modo JSON de un evento ves exactamente lo que se ha mandado: comprueba que no hay nombre ni correo.
 
 **Si no aparece nada** pasado un minuto: (a) ¿el token está copiado entero?, (b) ¿la región es la del proyecto?, (c) ¿en la consola del servidor sale el aviso «No he podido mandar eventos a Mixpanel»? Mixpanel no confirma si el token o la región son correctos: si no lo son, simplemente no verás los eventos. Es lo que **no he podido comprobar desde aquí**.
@@ -108,7 +108,7 @@ Estos informes son **Funnels** con **Holding property constant → `search_id`**
 | Cohortes semanales | **Retention** → evento inicial `route_planned` con `es_primera_ruta = true`; evento de vuelta `route_planned` con `es_primera_ruta = false`; intervalo **Week**. |
 
 ### Bloque 5 · Happiness
-La pregunta «¿El cargador estaba disponible cuando llegaste?» sale después del viaje, es de un toque y se puede ignorar. Cada respuesta lleva `disponible_pct` (100 si «Sí», 0 si «No») y `no_disponible_pct` (al revés): así Mixpanel da el porcentaje directamente con una **media**, sin fórmulas.
+La pregunta «¿El cargador funcionaba cuando llegaste?» sale después del viaje, es de un toque y se puede ignorar. Cada respuesta lleva `disponible_pct` (100 si «Sí», 0 si «No») y `no_disponible_pct` (al revés): así Mixpanel da el porcentaje directamente con una **media**, sin fórmulas.
 
 | Informe | Cómo montarlo |
 |---|---|

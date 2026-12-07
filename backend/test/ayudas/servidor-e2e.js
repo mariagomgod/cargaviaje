@@ -11,7 +11,7 @@
 //   · control  POST /reiniciar {estado}: deja los servicios simulados como se pide y arranca otra vez la aplicación sin nada guardado
 //              (los usuarios y sus sesiones se conservan entre reinicios, en un archivo temporal o en --db; con {limpiarUsuarios: true} se borran todos)
 //              GET  /mixpanel → {eventos, peticiones}: lo que habría recibido Mixpanel (antes se vacía la cola de envío) · POST /mixpanel/vaciar · POST /mixpanel/modo {modo: ok|error500|rechaza}
-//              POST /valoracion/vencer: hace que ya toque la pregunta «¿El cargador estaba disponible…?» de todas las personas (salta la espera de 1 h tras la llegada)
+//              POST /valoracion/vencer: hace que ya toque la pregunta «¿El cargador funcionaba…?» de todas las personas (salta la espera de 1 h tras la llegada)
 //              POST /usuario {email?, nombre?, apellidos?, marca, modelo, anio}: crea una persona y devuelve {cookie: valor de la sesión} (atajo para no pasar por el registro en cada prueba)
 import http from 'node:http';
 import { mkdtempSync } from 'node:fs';

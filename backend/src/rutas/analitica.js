@@ -1,6 +1,6 @@
 // Direcciones de la analítica y avisos que manda el propio servidor (registro, inicio de sesión).
 //   POST /api/eventos                    la página avisa de algo que ha pasado (búsqueda, ruta, cargador elegido). Solo vale lo que está en el plan de seguimiento.
-//   POST /api/valoraciones               se apunta la pregunta «¿El cargador estaba disponible cuando llegaste?» para más adelante
+//   POST /api/valoraciones               se apunta la pregunta «¿El cargador funcionaba cuando llegaste?» para más adelante
 //   GET  /api/valoraciones/pendiente     ¿toca preguntar algo a esta persona ahora?
 //   POST /api/valoraciones/respuesta     la persona contesta (sí / no / no hice el viaje)
 // Todas exigen sesión iniciada (como el resto de la API). Si la analítica está apagada no hacen nada y contestan que todo va bien.

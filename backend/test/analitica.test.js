@@ -1,6 +1,6 @@
 // Pruebas de la analítica con Mixpanel (con un Mixpanel de mentira: no sale a internet ni gasta nada).
 // Lo que se comprueba: qué eventos salen y con qué propiedades, que no llega ningún dato personal, que la analítica nunca rompe la app,
-// la pregunta «¿El cargador estaba disponible cuando llegaste?» y que las bases de datos de antes siguen funcionando.
+// la pregunta «¿El cargador funcionaba cuando llegaste?» y que las bases de datos de antes siguen funcionando.
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync } from 'node:fs';
@@ -307,7 +307,7 @@ test('modo consola: los eventos se escriben (sin token) y no se manda nada a nin
   con.registrar('x', 'p'); assert.ok(!lineas.join('').includes(TOKEN), 'ni en modo consola sale el token');
 });
 
-// ---------- la pregunta «¿El cargador estaba disponible cuando llegaste?» ----------
+// ---------- la pregunta «¿El cargador funcionaba cuando llegaste?» ----------
 const HORA = 3600000;
 const programar = (a, cookie, extra = {}) => json(a.base, '/api/valoraciones', 'POST', { ruta_id: nuevoId(), busqueda_id: nuevoId(), cargador: 2, cargador_texto: 'Operador 143 · Madrid', llegada_prevista_ms: Date.now() - 3 * HORA, ...extra }, { cookie });
 const pendiente = async (a, cookie) => (await (await json(a.base, '/api/valoraciones/pendiente', 'GET', undefined, { cookie })).json()).pendiente;
